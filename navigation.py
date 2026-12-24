@@ -36,6 +36,7 @@ def menu_navigation_ap(page_actuelle):
 
     toutes_les_rp = [
         ("ap1", "pages/realisation_professionnel/gitlab_admin.py", "GitLab Admin"),
+        ("ap2", "pages/realisation_professionnel/generateur_odoo.py", "Générateur Odoo"),
     ]
     
     autres_rp = [rp for rp in toutes_les_rp if rp[0] != page_actuelle]

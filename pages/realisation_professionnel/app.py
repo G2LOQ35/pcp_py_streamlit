@@ -25,4 +25,9 @@ st.divider()
 
 st.subheader("Mes réalisations professionnelles (AP)")
 
-st.page_link("pages/realisation_professionnel/gitlab_admin.py", label="GitLab Admin", icon="📄")
+col1, col2 = st.columns(2)
+
+with col1:
+    st.page_link("pages/realisation_professionnel/gitlab_admin.py", label="GitLab Admin", icon="📄")
+with col2:
+    st.page_link("pages/realisation_professionnel/generateur_odoo.py", label="GitLab Admin", icon="📄")

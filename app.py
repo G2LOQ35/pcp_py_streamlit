@@ -14,6 +14,7 @@ pg = st.navigation({
     ],
     "Ateliers Pro (BTS SIO)": [
         st.Page("pages/realisation_professionnel/gitlab_admin.py", title="GitLab Admin", icon="📄"),
+        st.Page("pages/realisation_professionnel/generateur_odoo.py", title="Générateur Odoo", icon="📄"),
     ]
 })
 
