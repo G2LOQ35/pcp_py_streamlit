@@ -22,13 +22,13 @@ st.subheader("Mes 4 Réalisations Professionnelles (Stage 1)")
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
-    st.page_link("pages/stage_1/premiere_rp.py", label="Réalisation 1", icon="📄")
+    st.page_link("pages/stage_1/premiere_rp.py", label="Vérification et automatisation", icon="📄")
 with col2:
-    st.page_link("pages/stage_1/deuxieme_rp.py", label="Réalisation 2", icon="📄")
+    st.page_link("pages/stage_1/deuxieme_rp.py", label="Refactorisation/restructuration ", icon="📄")
 with col3:
-    st.page_link("pages/stage_1/troisieme_rp.py", label="Réalisation 3", icon="📄")
+    st.page_link("pages/stage_1/troisieme_rp.py", label="Documentation/schéma", icon="📄")
 with col4:
-    st.page_link("pages/stage_1/quatrieme_rp.py", label="Réalisation 4", icon="📄")
+    st.page_link("pages/stage_1/quatrieme_rp.py", label="Refonte graphique", icon="📄")
 
 st.divider()
 st.page_link("accueil.py", label="Retour à l'Accueil", icon="🏠")
