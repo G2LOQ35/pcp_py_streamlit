@@ -1,4 +1,5 @@
 import streamlit as st
+from navigation import menu_navigation
 
 st.title("Mes Ateliers de Professionnalisation (AP)")
 
@@ -17,6 +18,8 @@ Ces projets répondent à un besoin décrit dans un contexte d’organisation, s
 
 Les réalisations présentées ici détaillent pour chaque AP le besoin, les missions menées, les compétences mobilisées et les productions réalisées.
 """)
+
+menu_navigation()
 
 st.divider()
 

@@ -1,6 +1,6 @@
 import streamlit as st
 
-def menu_navigation_stage1(page_actuelle):
+def menu_navigation():
     st.divider()
     st.subheader("Navigation rapide")
     
@@ -11,6 +11,9 @@ def menu_navigation_stage1(page_actuelle):
         st.page_link("pages/stage_1/app.py", label="Retour au Stage 1", icon="⬅️")
     with col_c:
         st.page_link("pages/realisation_professionnel/app.py", label="BTS SIO", icon="🛠️")
+
+def menu_navigation_stage1(page_actuelle):
+    menu_navigation()
 
     st.write("**Autres réalisations du Stage 1 :**")
     toutes_les_rp = [
@@ -29,16 +32,7 @@ def menu_navigation_stage1(page_actuelle):
 
 
 def menu_navigation_ap(page_actuelle):
-    st.divider()
-    st.subheader("Navigation rapide")
-    
-    col_a, col_b, col_c = st.columns(3)
-    with col_a:
-        st.page_link("accueil.py", label="Retour à l'Accueil", icon="🏠")
-    with col_b:
-        st.page_link("pages/realisation_professionnel/app.py", label="Retour aux AP (BTS SIO)", icon="⬅️")
-    with col_c:
-        st.page_link("pages/stage_1/app.py", label="Stage 1", icon="1️⃣")
+    menu_navigation()
 
     toutes_les_rp = [
         ("ap1", "pages/realisation_professionnel/gitlab_admin.py", "GitLab Admin"),

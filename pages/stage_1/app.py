@@ -1,4 +1,5 @@
 import streamlit as st
+from navigation import menu_navigation
 
 st.title("Stage de 1ère année - Provectio")
 
@@ -15,6 +16,8 @@ st.markdown("J’ai principalement travaillé sur **Octopus**, le site web inter
 st.markdown("Les réalisations professionnelles présentées dans les pages suivantes détaillent les missions que j’ai menées au cours de ce stage, " \
             "les compétences mobilisées, ainsi que les productions réalisées.")
 
+menu_navigation()
+
 st.divider()
 st.subheader("Mes 4 Réalisations Professionnelles (Stage 1)")
 
@@ -29,6 +32,3 @@ with col3:
     st.page_link("pages/stage_1/troisieme_rp.py", label="Documentation/schéma", icon="📄")
 with col4:
     st.page_link("pages/stage_1/quatrieme_rp.py", label="Refonte graphique", icon="📄")
-
-st.divider()
-st.page_link("accueil.py", label="Retour à l'Accueil", icon="🏠")
