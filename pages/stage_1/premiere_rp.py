@@ -96,17 +96,17 @@ st.divider()
 st.subheader("Preuves")
 
 st.image(
-    "images/Resolution_ID.png",
+    "images/stage_1/Resolution_ID.png",
     caption="Résolution du bug des ID",
 )
 
 st.image(
-    "images/rapport_valide.png",
+    "images/stage_1/rapport_valide.png",
     caption="Exemple d’un rapport valide",
 )
 
 st.image(
-    "images/rapport_non_valide.png",
+    "images/stage_1/rapport_non_valide.png",
     caption="Exemple de bugs trouvés sur des rapports",
 )
 

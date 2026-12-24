@@ -96,24 +96,24 @@ st.divider()
 
 st.subheader("Preuves")
 
-st.image("images/rapport_valide.png", caption="Ancienne version")
+st.image("images/stage_1/rapport_valide.png", caption="Ancienne version")
 
 st.divider()
 
-st.image("images/ProcyberFlash_V2_newLogo.png", caption="Maquette cible")
+st.image("images/stage_1/ProcyberFlash_V2_newLogo.png", caption="Maquette cible")
 
 col_gauche, col_droite = st.columns(2)
 
 with col_gauche:
-    st.image("images/New_ProcyberFlash_codes_couleur.png", use_container_width=True)
+    st.image("images/stage_1/New_ProcyberFlash_codes_couleur.png", use_container_width=True)
 
 with col_droite:
-    st.image("images/ProcyberFlash_New_Finale_codes_couleurs.png", use_container_width=True)
+    st.image("images/stage_1/ProcyberFlash_New_Finale_codes_couleurs.png", use_container_width=True)
 
 st.caption("Guide développeur")
 
 st.divider()
 
-st.image("images/modif_apporté.png", caption="Version finale réalisé")
+st.image("images/stage_1/modif_apporté.png", caption="Version finale réalisé")
 
 menu_navigation_stage1("rp4")

@@ -89,16 +89,16 @@ st.divider()
 st.subheader("Preuves")
 
 st.image(
-    "images/avant_refactorisation.png",
+    "images/stage_1/avant_refactorisation.png",
     caption="Avant refactorisation",
 )
 
 st.image(
-    "images/apres_refactorisation_1.png"
+    "images/stage_1/apres_refactorisation_1.png"
 )
 
 st.image(
-    "images/apres_refactorisation_2.png",
+    "images/stage_1/apres_refactorisation_2.png",
     caption="Après refactorisation"
 )
 
