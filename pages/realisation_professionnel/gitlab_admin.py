@@ -28,7 +28,7 @@ st.markdown("""
     produit du code.
     
     **1 – Étude des besoins** : création du projet de groupe par fork du projet modèle, lecture et reformulation du cahier des charges, puis élaboration de maquettes pour une 
-    interface homogène. L’application comporte trois pages distinctes : Projets, Utilisateurs et Groupes.
+    interface homogène. L’application comporte trois pages distinctes : Projets, Utilisateurs et Groupes (autres pages négligées pour la présentation).
     
     **2 – Environnement de test** : chaque membre a installé son propre serveur GitLab CE 18.4.1 sur une machine virtuelle Ubuntu Server 24.04 (VMware vSphere), avec une 
     adresse IP statique, puis a restauré un jeu d’essai (10 utilisateurs, 3 groupes et leurs projets).
@@ -41,13 +41,13 @@ st.dataframe(
     pd.DataFrame(
         {
             "Besoin": [
-                "Lister les utilisateurs, triés par nom d’utilisateur",
+                "Lister les utilisateurs",
                 "Changer la limite de projets",
                 "Bloquer un utilisateur",
                 "Débloquer un utilisateur",
             ],
             "Requête (API v4)": [
-                "`GET /api/v4/users?order_by=username&sort=asc`",
+                "`GET /api/v4/users`",
                 "`PUT /api/v4/users/:id (projects_limit)`",
                 "`POST /api/v4/users/:id/block`",
                 "`POST /api/v4/users/:id/unblock`"
@@ -70,7 +70,7 @@ st.subheader("Environnement technologique")
 st.markdown("""
     **Développement** : JavaScript (Vanilla, DOM API), HTML5, CSS, Vite, API REST GitLab v4
 
-    **Infrastructure** : GitLab CE 18.4.1, Ubuntu Server 24.04, VMware vSphere, SSH (MobaXterm), WinSCP
+    **Infrastructure** : GitLab, Ubuntu Server, VMware vSphere, SSH (MobaXterm), WinSCP
 
     **Gestion de projet** : Git, GitLab (issues, milestones, branches, Merge Requests)
 """)
@@ -79,7 +79,7 @@ st.divider()
 
 st.subheader("Moyens")
 
-st.markdown("""Cahier des charges, documentation de l’API REST GitLab 18.4, guide de bonnes
+st.markdown("""Cahier des charges, documentation de l’API REST GitLab, guide de bonnes
     pratiques JavaScript, pages HTML et feuille de style initiales, modèle de VM, fiche technique de configuration et jeu d’essai.
 """)
 
