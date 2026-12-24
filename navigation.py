@@ -14,10 +14,10 @@ def menu_navigation_stage1(page_actuelle):
     # 2. Liens vers les autres Réalisations Professionnelles
     st.write("**Autres réalisations du Stage 1 :**")
     toutes_les_rp = [
-        ("rp1", "pages/stage_1/premiere_rp.py", "Vérification et automatisation de la génération de rapports clients"),
-        ("rp2", "pages/stage_1/deuxieme_rp.py", "2ème Réalisation Pro"),
-        ("rp3", "pages/stage_1/troisieme_rp.py", "3ème Réalisation Pro"),
-        ("rp4", "pages/stage_1/quatrieme_rp.py", "4ème Réalisation Pro"),
+        ("rp1", "pages/stage_1/premiere_rp.py", "Vérification et automatisation"),
+        ("rp2", "pages/stage_1/deuxieme_rp.py", "Refactorisation/restructuration "),
+        ("rp3", "pages/stage_1/troisieme_rp.py", "Documentation/schéma"),
+        ("rp4", "pages/stage_1/quatrieme_rp.py", "Refonte graphique"),
     ]
     
     # Filtre pour ne garder que les 3 autres RP
